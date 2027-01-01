@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2652-sum-multiples](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2769-find-the-maximum-achievable-number) |
 | [3360-stone-removal-game](https://github.com/aradheyatiwari/leetcodesolution/tree/master/3360-stone-removal-game) |
+| [3492-maximum-containers-on-a-ship](https://github.com/aradheyatiwari/leetcodesolution/tree/master/3492-maximum-containers-on-a-ship) |
 ## Recursion
 |  |
 | ------- |
