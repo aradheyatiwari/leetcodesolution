@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2409-count-days-spent-together) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2469-convert-the-temperature](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2652-sum-multiples) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/aradheyatiwari/leetcodesolution/tree/master/0204-count-primes) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2443-sum-of-number-and-its-reverse) |
 ## Number Theory
 |  |
 | ------- |
