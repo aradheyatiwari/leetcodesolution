@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/aradheyatiwari/leetcodesolution/tree/master/0258-add-digits) |
 | [0384-shuffle-an-array](https://github.com/aradheyatiwari/leetcodesolution/tree/master/0384-shuffle-an-array) |
 | [0507-perfect-number](https://github.com/aradheyatiwari/leetcodesolution/tree/master/0507-perfect-number) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1486-xor-operation-in-an-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/aradheyatiwari/leetcodesolution/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/aradheyatiwari/leetcodesolution/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/aradheyatiwari/leetcodesolution/tree/master/0125-valid-palindrome) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1528-shuffle-string](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1528-shuffle-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2409-count-days-spent-together](https://github.com/aradheyatiwari/leetcodesolution/tree/master/2409-count-days-spent-together) |
@@ -308,9 +310,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aradheyatiwari/leetcodesolution/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
